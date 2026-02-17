@@ -1,6 +1,13 @@
-import React from 'react';
-import { Phone, Mail, MapPin, Instagram, Facebook } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import React from "react";
+import {
+  Phone,
+  Mail,
+  MapPin,
+  Instagram,
+  Facebook,
+  MessageCircle,
+} from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
@@ -15,24 +22,34 @@ const Footer: React.FC = () => {
               <span className="text-primary">BPL</span> EQUIPMENTS
             </h3>
             <p className="text-gray-400 mb-4">
-              Leading provider of commercial kitchen equipment solutions for hotels, restaurants, cafes, and industrial kitchens.
+              Leading provider of commercial kitchen equipment solutions for
+              hotels, restaurants, cafes, and industrial kitchens.
             </p>
             <div className="flex gap-4">
-              <a 
-                href="https://www.instagram.com/bplequipments?igsh=MWtuYnA0eGo1ZjVsbw==" 
-                target="_blank" 
+              <a
+                href="https://www.instagram.com/bplequipments?igsh=MWtuYnA0eGo1ZjVsbw=="
+                target="_blank"
                 rel="noopener noreferrer"
                 className="bg-gradient-to-br from-purple-500 to-pink-500 p-2 rounded-lg hover:scale-110 transition-transform"
               >
                 <Instagram size={20} />
               </a>
-              <a 
-                href="https://www.facebook.com/share/17wp8Xp8ox/" 
-                target="_blank" 
+              <a
+                href="https://www.facebook.com/share/17wp8Xp8ox/"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="bg-blue-600 p-2 rounded-lg hover:scale-110 transition-transform"
               >
                 <Facebook size={20} />
+              </a>
+              <a
+                href="https://wa.me/917676962769?text=Hi%20BPL%20I%27m%20interested%20in%20your%20product"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-green-500 p-2 rounded-lg hover:scale-110 transition-transform"
+                title="Chat with us on WhatsApp"
+              >
+                <MessageCircle size={20} />
               </a>
             </div>
           </div>
@@ -42,27 +59,42 @@ const Footer: React.FC = () => {
             <h4 className="text-xl font-bold mb-4">Quick Links</h4>
             <ul className="space-y-2">
               <li>
-                <Link to="/" className="text-gray-400 hover:text-primary transition-colors">
+                <Link
+                  to="/"
+                  className="text-gray-400 hover:text-primary transition-colors"
+                >
                   Home
                 </Link>
               </li>
               <li>
-                <Link to="/about" className="text-gray-400 hover:text-primary transition-colors">
+                <Link
+                  to="/about"
+                  className="text-gray-400 hover:text-primary transition-colors"
+                >
                   About Us
                 </Link>
               </li>
               <li>
-                <Link to="/products" className="text-gray-400 hover:text-primary transition-colors">
+                <Link
+                  to="/products"
+                  className="text-gray-400 hover:text-primary transition-colors"
+                >
                   Products
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="text-gray-400 hover:text-primary transition-colors">
+                <Link
+                  to="/services"
+                  className="text-gray-400 hover:text-primary transition-colors"
+                >
                   Services
                 </Link>
               </li>
               <li>
-                <Link to="/contact" className="text-gray-400 hover:text-primary transition-colors">
+                <Link
+                  to="/contact"
+                  className="text-gray-400 hover:text-primary transition-colors"
+                >
                   Contact
                 </Link>
               </li>
@@ -76,24 +108,43 @@ const Footer: React.FC = () => {
               <li className="flex items-start gap-2">
                 <Phone size={20} className="text-primary mt-1 flex-shrink-0" />
                 <div>
-                  <a href="tel:7676962769" className="text-gray-400 hover:text-primary transition-colors block">
+                  <a
+                    href="tel:7676962769"
+                    className="text-gray-400 hover:text-primary transition-colors block"
+                  >
                     +91 7676962769
                   </a>
-                  <a href="tel:8970599544" className="text-gray-400 hover:text-primary transition-colors block">
+                  <a
+                    href="tel:8970599544"
+                    className="text-gray-400 hover:text-primary transition-colors block"
+                  >
                     +91 8970599544
                   </a>
                 </div>
               </li>
               <li className="flex items-start gap-2">
                 <Mail size={20} className="text-primary mt-1 flex-shrink-0" />
-                <a href="mailto:bplequipments@gmail.com" className="text-gray-400 hover:text-primary transition-colors">
-                  bplequipments@gmail.com
-                </a>
+                <div>
+                  <a
+                    href="mailto:bplequipments@gmail.com"
+                    className="text-gray-400 hover:text-primary transition-colors block"
+                  >
+                    bplequipments@gmail.com
+                  </a>
+                  <a
+                    href="mailto:Latheesh_nc@yahoo.com"
+                    className="text-gray-400 hover:text-primary transition-colors block"
+                  >
+                    Latheesh_nc@yahoo.com
+                  </a>
+                </div>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin size={20} className="text-primary mt-1 flex-shrink-0" />
                 <span className="text-gray-400">
-                  Peenya, Bengaluru,<br />Karnataka 560058
+                  Peenya, Bengaluru,
+                  <br />
+                  Karnataka 560058
                 </span>
               </li>
             </ul>

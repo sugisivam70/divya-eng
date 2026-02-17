@@ -1,16 +1,17 @@
-import React, { useState } from 'react';
-import { Menu, X } from 'lucide-react';
-import { Link, NavLink } from 'react-router-dom';
+import React, { useState } from "react";
+import { Menu, X } from "lucide-react";
+import { Link, NavLink } from "react-router-dom";
 
 const Navbar: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
-    { name: 'Home', href: '/' },
-    { name: 'About', href: '/about' },
-    { name: 'Products', href: '/products' },
-    { name: 'Services', href: '/services' },
-    { name: 'Contact', href: '/contact' },
+    { name: "Home", href: "/" },
+    { name: "About", href: "/about" },
+    { name: "Products", href: "/products" },
+    { name: "Gallery", href: "/gallery" },
+    { name: "Services", href: "/services" },
+    { name: "Contact", href: "/contact" },
   ];
 
   return (
@@ -19,7 +20,11 @@ const Navbar: React.FC = () => {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3">
-            <img src="/bpl-logo.png" alt="BPL Equipments" className="h-12 w-auto" />
+            <img
+              src="/bpl-logo.png"
+              alt="BPL Equipments"
+              className="h-12 w-auto"
+            />
             <div className="text-2xl font-bold">
               <span className="text-primary">BPL</span>
               <span className="text-gray-800"> EQUIPMENTS</span>
@@ -32,9 +37,9 @@ const Navbar: React.FC = () => {
               <NavLink
                 key={link.name}
                 to={link.href}
-                className={({ isActive }) => 
+                className={({ isActive }) =>
                   `text-gray-700 hover:text-primary font-medium transition-colors duration-300 relative group ${
-                    isActive ? 'text-primary' : ''
+                    isActive ? "text-primary" : ""
                   }`
                 }
               >
