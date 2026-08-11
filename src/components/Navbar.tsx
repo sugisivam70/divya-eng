@@ -9,7 +9,6 @@ const Navbar: React.FC = () => {
     { name: "Home", href: "/" },
     { name: "About", href: "/about" },
     { name: "Products", href: "/products" },
-    { name: "Gallery", href: "/gallery" },
     { name: "Services", href: "/services" },
     { name: "Contact", href: "/contact" },
   ];
@@ -21,13 +20,15 @@ const Navbar: React.FC = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3">
             <img
-              src="/bpl-logo.png"
-              alt="BPL Equipments"
+              src="/public/divya-engfile/logo.jpeg"
+              alt="Divya Engineerings"
               className="h-12 w-auto"
             />
-            <div className="text-2xl font-bold">
-              <span className="text-primary">BPL</span>
-              <span className="text-gray-800"> EQUIPMENTS</span>
+            <div className="flex flex-col">
+              <span className="text-xl font-bold text-blue-600">DIVYA</span>
+              <span className="text-sm font-semibold text-gray-800 -mt-1">
+                ENGINEERINGS
+              </span>
             </div>
           </Link>
 

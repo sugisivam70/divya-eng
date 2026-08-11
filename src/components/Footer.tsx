@@ -19,11 +19,12 @@ const Footer: React.FC = () => {
           {/* Company Info */}
           <div>
             <h3 className="text-2xl font-bold mb-4">
-              <span className="text-primary">BPL</span> EQUIPMENTS
+              <span className="text-primary">DIVYA</span> ENGINEERINGS
             </h3>
             <p className="text-gray-400 mb-4">
-              Leading provider of commercial kitchen equipment solutions for
-              hotels, restaurants, cafes, and industrial kitchens.
+              Leading heavy fabrication and engineered equipment manufacturer
+              serving water treatment, oil & gas, food processing, and
+              industrial sectors.
             </p>
             <div className="flex gap-4">
               <a
@@ -43,7 +44,7 @@ const Footer: React.FC = () => {
                 <Facebook size={20} />
               </a>
               <a
-                href="https://wa.me/917676962769?text=Hi%20BPL%20I%27m%20interested%20in%20your%20product"
+                href="https://wa.me/918722556051?text=Hi%20DIVYA%20ENGINEERINGS%20I%27m%20interested%20in%20your%20products"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-green-500 p-2 rounded-lg hover:scale-110 transition-transform"
@@ -109,16 +110,10 @@ const Footer: React.FC = () => {
                 <Phone size={20} className="text-primary mt-1 flex-shrink-0" />
                 <div>
                   <a
-                    href="tel:7676962769"
+                    href="tel:8722556051"
                     className="text-gray-400 hover:text-primary transition-colors block"
                   >
-                    +91 7676962769
-                  </a>
-                  <a
-                    href="tel:8970599544"
-                    className="text-gray-400 hover:text-primary transition-colors block"
-                  >
-                    +91 8970599544
+                    +91 8722556051
                   </a>
                 </div>
               </li>
@@ -126,25 +121,21 @@ const Footer: React.FC = () => {
                 <Mail size={20} className="text-primary mt-1 flex-shrink-0" />
                 <div>
                   <a
-                    href="mailto:bplequipments@gmail.com"
+                    href="mailto:divyaengineering2021@gmail.com"
                     className="text-gray-400 hover:text-primary transition-colors block"
                   >
-                    bplequipments@gmail.com
-                  </a>
-                  <a
-                    href="mailto:Latheesh_nc@yahoo.com"
-                    className="text-gray-400 hover:text-primary transition-colors block"
-                  >
-                    Latheesh_nc@yahoo.com
+                    divyaengineering2021@gmail.com
                   </a>
                 </div>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin size={20} className="text-primary mt-1 flex-shrink-0" />
                 <span className="text-gray-400">
-                  Peenya, Bengaluru,
+                  No ¾ 6/7 Cross Andrahalli,
                   <br />
-                  Karnataka 560058
+                  Peenya 2nd Stage,
+                  <br />
+                  Bangalore - 560091
                 </span>
               </li>
             </ul>
