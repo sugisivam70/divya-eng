@@ -20,7 +20,7 @@ const Navbar: React.FC = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3">
             <img
-              src="/public/divya-engfile/logo.jpeg"
+              src="public/divya-engfile/logo.jpeg"
               alt="Divya Engineerings"
               className="h-12 w-auto"
             />
